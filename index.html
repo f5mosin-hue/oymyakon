@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Оймякон 2027 — штаб</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❄️</text></svg>">
+</head><body style="margin:0;background:#081222;color:#cfe6ff;font:16px system-ui,sans-serif">
+<p id="l" style="padding:40px">Загружаю штаб…</p>
+<script>
+(function(){var U='https://firestore.googleapis.com/v1/projects/oymyakon-shtab/databases/(default)/documents/site/html?key=AIzaSyDMTfoQ9KcFUJpNLncqcRgleLUiwms7VTU';
+function show(h){document.open();document.write(h);document.close()}
+fetch(U,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var h=j.fields.html.stringValue;try{localStorage.setItem('shtab_html',h)}catch(e){}show(h)})
+.catch(function(){var h=null;try{h=localStorage.getItem('shtab_html')}catch(e){}if(h)show(h);else document.getElementById('l').textContent='Не удалось загрузить штаб. Проверь интернет и обнови страницу.'})})();
+</script></body></html>
